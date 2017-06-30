@@ -71,22 +71,24 @@ A typical user would open the app to a homepage that lists every lottery availab
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your app_
+_planning your app_
 * Sketch out storyboard of app/user flow 
 * Research embedding web pages, filling forms on web page
 * Detail UI and all functionality (and stretch functionality) 
-
+2 days 
 #### Week 2
 _finishing a usable build_
 * Skeleton of user flow/all screens 
-* Functionality: User can open app, pick a lottery, and enter it (web page embed) 
+* Get new user information for lottery entry 
+* Lottery home TableView filled out with current lotteries 
 
 #### Week 3
+* User can open app, pick a lottery, and enter it (web page embed) 
 * Auto-fill user information in lottery websites 
-* Lottery home shows if lottery is open/closed; user can select favorite lotteries
 
 #### Week 4
-* Push notifications for lottery open/close times 
+* Lottery home shows if lottery is open/closed; user can select favorite lotteries 
+* Push notifications for lottery open/close times  
 
 #### Week 5
 _starting the polish_
@@ -95,7 +97,7 @@ _starting the polish_
 #### Week 6
 _submitting to the App Store_
 * Write and perfect copy 
-* Add graphics to how-to/welcome
+* Add graphics to how-to/welcome 
 * App icon/logo 
 
 [Back to top ^](#)
