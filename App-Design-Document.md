@@ -72,18 +72,18 @@ A typical user would open the app to a homepage that lists every lottery availab
 
 #### Week 1
 _planing your app_
-*Sketch out storyboard of app/user flow 
-*Research embedding web pages, filling forms on web page
-*Detail UI and all functionality (and stretch functionality) 
+* Sketch out storyboard of app/user flow 
+* Research embedding web pages, filling forms on web page
+* Detail UI and all functionality (and stretch functionality) 
 
 #### Week 2
 _finishing a usable build_
-*Skeleton of user flow/all screens 
-*Functionality: User can open app, pick a lottery, and enter it (web page embed) 
+* Skeleton of user flow/all screens 
+* Functionality: User can open app, pick a lottery, and enter it (web page embed) 
 
 #### Week 3
-*Auto-fill user information in lottery websites 
-*Lottery home shows if lottery is open/closed; user can select favorite lotteries
+* Auto-fill user information in lottery websites 
+* Lottery home shows if lottery is open/closed; user can select favorite lotteries
 
 #### Week 4
 * Push notifications for lottery open/close times 
@@ -94,8 +94,8 @@ _starting the polish_
 
 #### Week 6
 _submitting to the App Store_
-*Write and perfect copy 
-*Add graphics to how-to/welcome
-*App icon/logo 
+* Write and perfect copy 
+* Add graphics to how-to/welcome
+* App icon/logo 
 
 [Back to top ^](#)
