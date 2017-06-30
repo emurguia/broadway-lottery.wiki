@@ -41,22 +41,27 @@ A typical user would open the app to a homepage that lists every lottery availab
 ### Technical
 
 #### Screens
-* Welcome/How To 
-* 
+* Welcome/How To (multiple/swipe through?)
+* Home Lottery Page/Navigation
+* Lottery Entry (web page embeds) for each lottery 
 
 #### External services
-* [list which APIs or external services will your app use?]
+* N/A
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  ** Welcome
+  ** Home
+  ** WKWebView 
 * View Controllers
-  * [list all view controllers you will need]
+  ** WelcomeViewController
+  ** HomeViewController
+  ** WKWebViewController 
 * Other Classes
-  * [list any other classes you will need]
+  ** LotteryCell
 
 #### Data models
-* [list all Parse data models your app will need]
+* N/A
 
 [Back to top ^](#)
 
@@ -67,24 +72,30 @@ A typical user would open the app to a homepage that lists every lottery availab
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+*Sketch out storyboard of app/user flow 
+*Research embedding web pages, filling forms on web page
+*Detail UI and all functionality (and stretch functionality) 
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+*Skeleton of user flow/all screens 
+*Functionality: User can open app, pick a lottery, and enter it (web page embed) 
 
 #### Week 3
-* [goals for the week]
+*Auto-fill user information in lottery websites 
+*Lottery home shows if lottery is open/closed; user can select favorite lotteries
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Push notifications for lottery open/close times 
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* UI/Design 
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+*Write and perfect copy 
+*Add graphics to how-to/welcome
+*App icon/logo 
 
 [Back to top ^](#)
