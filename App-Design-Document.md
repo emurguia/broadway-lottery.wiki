@@ -68,7 +68,7 @@ _planning your app_
 * Sketch out storyboard of app/user flow 
 * Research embedding web pages, filling forms on web page
 * Detail UI and all functionality (and stretch functionality) 
-2 days 
+ 
 #### Week 2
 _finishing a usable build_
 * Skeleton of user flow/all screens 
