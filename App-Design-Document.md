@@ -49,16 +49,9 @@ A typical user would open the app to a homepage that lists every lottery availab
 * N/A
 
 #### Views, View Controllers, and other Classes
-* Views
-  ** Welcome
-  ** Home
-  ** WKWebView 
-* View Controllers
-  ** WelcomeViewController
-  ** HomeViewController
-  ** WKWebViewController 
-* Other Classes
-  ** LotteryCell
+* Views: Welcome, Home, WKWebView 
+* View Controllers: WelcomeViewController, HomeViewController, WKWebViewController 
+* Other Classes: LotteryCell
 
 #### Data models
 * N/A
