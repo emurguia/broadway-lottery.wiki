@@ -45,6 +45,7 @@ A typical user would open the app to a homepage that lists every lottery availab
 * Collect User Info 
 * Home Lottery Page 
 * Lottery Entry (web page embeds) for each lottery 
+* Options Pages
 
 #### External services
 * N/A
