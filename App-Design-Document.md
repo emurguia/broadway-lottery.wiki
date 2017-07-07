@@ -41,14 +41,15 @@ A typical user would open the app to a homepage that lists every lottery availab
 ### Technical
 
 #### Screens
-* Welcome - UIPageView with 4 Views user swipes through 
-* Collect User Info 
-* Home Lottery Page 
-* Lottery Entry (web page embeds) for each lottery 
-* Options Pages
+* Welcome -- UIPageView with 4 Views user swipes through 
+* Collect User Info -- form that collects basic user info
+* Home Lottery Page -- table that displays available lotteries to enter
+* Lottery Entry -- web page embeds for each lottery 
+* Options Page -- options to change notification settings and autofill info 
 
 #### External services
-* N/A
+* SwiftKeychainWrapper
+* SwiftWebVC 
 
 #### Views, View Controllers, and other Classes
 Views: 
@@ -57,24 +58,23 @@ Views:
 View Controllers: 
 * WelcomePageViewController -- Page View Controller that handles welcome logic 
 * UserInfoViewController -- View Controller that handles collection of user data 
-* HomeViewController -- View Controller that displays shows in a table view 
-* LotteryWebViewController -- Web View Controller that displays lottery webpages 
+* HomeViewController -- View Controller that displays shows in a table view  
 * OptionsViewController -- View Controller that handles options logic 
 
 Other Classes: 
 
 Data models: 
-* User -- model that stores user's name, email, zip, and birthdate  
 * Show -- model that stores titles and lottery times of shows 
 
 Internal services: 
-* UserService -- creates a user and obtain user's information 
-* ShowService -- fetches shows 
 
 Extensions: 
 * UIColor+Utility -- standardize colors throughout app 
 * UIFont+Utility -- standardize fonts throughout app
-*   
+
+Supporting: 
+* Constants -- holds constants references for setting keys 
+
 [Back to top ^](#)
 
 ---
@@ -90,13 +90,33 @@ _planning your app_
  
 #### Week 2
 _finishing a usable build_
-* Skeleton of user flow/all screens 
-* Get new user information for lottery entry 
-* Lottery home TableView filled out with current lotteries 
+Monday: 
+* Finish App Design Document - 4 hours 
+
+Tuesday: 
+Welcome 
+* Create storyboard with ability to swipe through to different views - 1 hour
+* Add text elements and images for each view - 1 hour
+* Connect button to CollectUserInfo - 1 hour 
+
+Wednesday - Friday: 
+CollectUserInfo
+* Set up Storyboard and connect to ViewController - .5 hours 
+* As user fills out textfields, save data to keychain - 3 hours 
+* Create Constants.swift to store key values for keychain - 1 hour  
+* Switch view to LotteryHome after last screen - 1 hour 
+* Configure AppDelegate so welcome/collect user info only shows up if first time user - 2 hours 
 
 #### Week 3
-* User can open app, pick a lottery, and enter it (web page embed) 
-* Auto-fill user information in lottery websites 
+LotteryHome
+* Create TableView and TableViewCell 
+* Hard code in number of cells/contents of cells 
+* Create Show class with title, open time, close time variables 
+* Create enum with cases for all shows 
+* Connect each cell to corresponding Lottery Web Page 
+
+LotteryEntry 
+* Autofill user information into forms by injecting JavaScript  
 
 #### Week 4
 * Lottery home shows if lottery is open/closed; user can select favorite lotteries 
