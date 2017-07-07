@@ -32,7 +32,7 @@ The biggest target will be theater fans living in the New York area who will be 
 #### Experience
 A new user will be greeted with a welcome/how to screen describing the purpose of the app and how entering online Broadway lotteries works. After this welcome screen, the user will proceed to a series of screens/form that ask the user to fill out their basic information. (This is the information that the online lottery forms require) After filling this out once, a user will never have to fill it out again. 
 
-A typical user would open the app to a homepage that lists every lottery available for entry. The user would be able to select all lotteries that they were interested in and hide any they were not interested in. The page would indicate which lotteries were currently open, when they closed, which were closed, etc. When a user tapped on a lottery, they would be brought to the entry page (a webpage) for that lottery with all their information already filled out in the form. The user would then verify the form ("I am not a Robot") and click submit. The user would then be taken back to the home screen and be able to enter another lottery. 
+A typical user would open the app to a homepage that lists every lottery available for entry. The user would be able to select all lotteries that they were interested in and hide any they were not interested in. The page would indicate which lotteries were currently open, when they close, which ones were currently closed, etc. When a user tapped on a lottery, they would be brought to the entry page (a webpage) for that lottery with all their information already filled out in the form. The user would then verify the form ("I am not a Robot") and click submit. The user would then be taken back to the home screen and be able to enter another lottery. 
 
 [Back to top ^](#)
 
@@ -41,20 +41,29 @@ A typical user would open the app to a homepage that lists every lottery availab
 ### Technical
 
 #### Screens
-* Welcome/How To (multiple/swipe through?)
-* Home Lottery Page/Navigation
+* Welcome - UIPageView with 4 Views user swipes through 
+* Collect User Info 
+* Home Lottery Page 
 * Lottery Entry (web page embeds) for each lottery 
 
 #### External services
 * N/A
 
 #### Views, View Controllers, and other Classes
-* Views: Welcome, Home, WKWebView 
-* View Controllers: WelcomeViewController, HomeViewController, WKWebViewController 
-* Other Classes: LotteryCell
+Views: 
+*Show Cell -- a cell that displays information about a show 
+
+View Controllers: 
+* WelcomePageViewController -- Page View Controller that handles welcome logic 
+* UserInfoViewController -- View Controller that handles collection of user data 
+* HomeViewController -- View Controller that displays shows in a table view 
+* LotteryWebViewController -- Web View Controller that displays lottery webpages 
+* OptionsViewController -- View Controller that handles options logic 
+
+Other Classes: 
 
 #### Data models
-* N/A
+* User -- model that stores user's name, email, zip, and birthdate  
 
 [Back to top ^](#)
 
