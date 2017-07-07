@@ -51,7 +51,7 @@ A typical user would open the app to a homepage that lists every lottery availab
 
 #### Views, View Controllers, and other Classes
 Views: 
-*Show Cell -- a cell that displays information about a show 
+* Show Cell -- a cell that displays information about a show 
 
 View Controllers: 
 * WelcomePageViewController -- Page View Controller that handles welcome logic 
@@ -62,9 +62,18 @@ View Controllers:
 
 Other Classes: 
 
-#### Data models
+Data models: 
 * User -- model that stores user's name, email, zip, and birthdate  
+* Show -- model that stores titles and lottery times of shows 
 
+Internal services: 
+* UserService -- creates a user and obtain user's information 
+* ShowService -- fetches shows 
+
+Extensions: 
+* UIColor+Utility -- standardize colors throughout app 
+* UIFont+Utility -- standardize fonts throughout app
+*   
 [Back to top ^](#)
 
 ---
