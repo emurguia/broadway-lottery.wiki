@@ -89,11 +89,11 @@ Monday:
 
 Tuesday: 
 * Create Welcome storyboard with ability to swipe through to different views - 1 hour - DONE 
-* Add text elements and images for each view - 1 hour
-* Connect button to CollectUserInfo - 1 hour 
+* Add text elements and images for each view - 1 hour - DONE 
+* Connect button to CollectUserInfo - 1 hour - DONE 
 
 Wednesday:
-* Set up CollectUserInfo storyboard and connect to ViewController - .5 hours 
+* Set up CollectUserInfo storyboard and connect to ViewController - .5 hours - DONE 
 * Set up SwiftKeychainWrapper pod - .5 hours 
 * Put values of textfields into keychains- 3 hours 
 
