@@ -92,13 +92,15 @@ Welcome
 * Add text elements and images for each view - 1 hour
 * Connect button to CollectUserInfo - 1 hour 
 
-Wednesday - Friday: 
-CollectUserInfo
+Wednesday:
 * Set up Storyboard and connect to ViewController - .5 hours 
 * As user fills out textfields, save data to keychain - 3 hours 
+Thursday:
 * Create Constants.swift to store key values for keychain - 1 hour  
-* Switch view to LotteryHome after last screen - 1 hour 
-* Configure AppDelegate and UserDefaults so welcome/collect user info only shows up if first time user - 3 hours 
+* Switch view to LotteryHome after last screen - 2 hours
+Friday:
+* Set up UserDefaults isLoggedIn - 1 hour 
+* Configure AppDelegate so welcome/collect user info only shows up if first time user - 3 hours 
 
 #### Week 2
 Monday: 
@@ -107,37 +109,55 @@ LotteryHome
 * Create enum with cases for all shows - .5 hours 
 * Create TableView and TableViewCell and populate with shows - 3 hours 
 
-Tuesday - Wednesday: 
-* Connect each cell to corresponding Lottery Web Page (set up WKWebViews) - 6 hours 
+Tuesday
+* Set up WKWebViews for every lottery entry page - 4 hours 
 
-Thursday - Friday: 
-LotteryEntry 
-* Autofill user information into forms by injecting JavaScript - 8 hours 
+Wednesday 
+* Connect each cell to corresponding Lottery Web Page - 4 hours 
+
+Thursday: 
+* Get ids of inputs for all lottery entry websites - 1 hour 
+* Write JavaScript to autofill user info - 3 hours 
+
+Friday: 
+* Inject JavaScript into WKWebView by creating WKUserScripts for each website - 3 hours 
+* Test autofill functionalities - 1 hour 
 
 #### Week 3
 Options
-Monday - Tuesday: 
+Monday: 
 * Create Settings Storyboard - 1 hour 
+* Set up DLLocalNotifications pod - .5 hours 
 * Set up notifications for shows based on lottery opening/closing times - 5 hours 
+
+Tuesday: 
+* Continue setting up notifications 
+* Test notifications based on time - 1 hour 
 
 Wednesday: 
 * Connect on/off slider with sending notifications for shows - 4 hours 
 
-Thursday - Friday: 
+Thursday: 
 * Edit user info button takes user to CollectUserInfo view and updates keychain values - 3 hours 
+
+Friday: 
 * Lottery home shows if lottery is open/closed (based on time of day) - 4 hours 
 
 #### Week 4
 _starting the polish_
-Monday - Tuesday: 
-* Choose fonts and colors - 3 hours 
+Monday: 
+* Choose fonts and colors - 3 hours
+
+Tuesday:  
 * Layout and design edits - 3 hours 
 
 Wednesday: 
-* Write and perfect copy - 3 hours 
+* Draft and edit copy for Welcome, GetUserInfo, and Settings - 3 hours 
 
-Thursday - Friday: 
+Thursday: 
 * Add graphics to welcome - 4 hours
+
+Friday: 
 * App icon/logo - 4 hours 
 
 #### Week 5
