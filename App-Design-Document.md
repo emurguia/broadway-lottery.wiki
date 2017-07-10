@@ -48,8 +48,8 @@ A typical user would open the app to a homepage that lists every lottery availab
 * Options Page -- options to change notification settings and autofill info 
 
 #### External services
-* SwiftKeychainWrapper
-* SwiftWebVC 
+* [SwiftKeychainWrapper](https://github.com/jrendel/SwiftKeychainWrapper)
+* [DLLocalNotifications](https://github.com/d7laungani/DLLocalNotifications)
 
 #### Views, View Controllers, and other Classes
 Views: 
@@ -59,7 +59,7 @@ View Controllers:
 * WelcomePageViewController -- Page View Controller that handles welcome logic 
 * UserInfoViewController -- View Controller that handles collection of user data 
 * HomeViewController -- View Controller that displays shows in a table view  
-* OptionsViewController -- View Controller that handles options logic 
+* SettingsViewController -- View Controller that handles settings logic and displays settings in table view
 
 Other Classes: 
 
@@ -83,13 +83,6 @@ Supporting:
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planning your app_
-* Sketch out storyboard of app/user flow 
-* Research embedding web pages, filling forms on web page
-* Detail UI and all functionality (and stretch functionality) 
- 
-#### Week 2
-_finishing a usable build_
 Monday: 
 * Finish App Design Document - 4 hours 
 
@@ -105,31 +98,52 @@ CollectUserInfo
 * As user fills out textfields, save data to keychain - 3 hours 
 * Create Constants.swift to store key values for keychain - 1 hour  
 * Switch view to LotteryHome after last screen - 1 hour 
-* Configure AppDelegate so welcome/collect user info only shows up if first time user - 2 hours 
+* Configure AppDelegate and UserDefaults so welcome/collect user info only shows up if first time user - 3 hours 
+
+#### Week 2
+Monday: 
+LotteryHome
+* Create Show class with title, open time, close time variables - .5 hours 
+* Create enum with cases for all shows - .5 hours 
+* Create TableView and TableViewCell and populate with shows - 3 hours 
+
+Tuesday - Wednesday: 
+* Connect each cell to corresponding Lottery Web Page (set up WKWebViews) - 6 hours 
+
+Thursday - Friday: 
+LotteryEntry 
+* Autofill user information into forms by injecting JavaScript - 8 hours 
 
 #### Week 3
-LotteryHome
-* Create TableView and TableViewCell 
-* Hard code in number of cells/contents of cells 
-* Create Show class with title, open time, close time variables 
-* Create enum with cases for all shows 
-* Connect each cell to corresponding Lottery Web Page 
+Options
+Monday - Tuesday: 
+* Create Settings Storyboard - 1 hour 
+* Set up notifications for shows based on lottery opening/closing times - 5 hours 
 
-LotteryEntry 
-* Autofill user information into forms by injecting JavaScript  
+Wednesday: 
+* Connect on/off slider with sending notifications for shows - 4 hours 
+
+Thursday - Friday: 
+* Edit user info button takes user to CollectUserInfo view and updates keychain values - 3 hours 
+* Lottery home shows if lottery is open/closed (based on time of day) - 4 hours 
 
 #### Week 4
-* Lottery home shows if lottery is open/closed; user can select favorite lotteries 
-* Push notifications for lottery open/close times  
+_starting the polish_
+Monday - Tuesday: 
+* Choose fonts and colors - 3 hours 
+* Layout and design edits - 3 hours 
+
+Wednesday: 
+* Write and perfect copy - 3 hours 
+
+Thursday - Friday: 
+* Add graphics to welcome - 4 hours
+* App icon/logo - 4 hours 
 
 #### Week 5
-_starting the polish_
-* UI/Design 
-
-#### Week 6
 _submitting to the App Store_
-* Write and perfect copy 
-* Add graphics to how-to/welcome 
-* App icon/logo 
+* User Testing 
+* Bug fixes and final tweaks 
+
 
 [Back to top ^](#)
