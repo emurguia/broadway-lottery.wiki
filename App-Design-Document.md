@@ -55,6 +55,8 @@ A typical user would open the app to a homepage that lists every lottery availab
 #### Views, View Controllers, and other Classes
 Views: 
 * Show Cell -- a cell that displays information about a show 
+* Setting Cell -- a cell that displays settings information 
+* Show Notification Cell -- cell that displays notification settings for a show 
 
 View Controllers: 
 * WelcomePageViewController -- Page View Controller that handles welcome logic 
@@ -110,7 +112,8 @@ Monday:
 * Create TableView and TableViewCell and populate with shows - 3 hours 
 
 Tuesday:
-* Set up WKWebViews for every lottery entry page - 4 hours 
+* Collect URLs of all online lotteries to connect to - .5 hours 
+* Set up WKWebViews for every lottery entry web page - 4 hours 
 
 Wednesday:
 * Connect each cell to corresponding Lottery Web Page - 4 hours 
@@ -125,7 +128,8 @@ Friday:
 
 #### Week 3
 Monday: 
-* Create Settings Storyboard - 1 hour 
+* Create Settings Table View and connect to View Controller - .5 hours
+* Set up Settings Cell and Show Notification Cell - 1 hour 
 * Set up DLLocalNotifications pod - .5 hours 
 * Set up notifications for shows based on lottery opening/closing times - 5 hours 
 
@@ -137,15 +141,19 @@ Wednesday:
 * Connect on/off slider with sending notifications for shows - 4 hours 
 
 Thursday: 
-* Edit user info button takes user to CollectUserInfo view and updates keychain values - 3 hours 
+* Create a Edit User Info Button that directs view to CollectUserInfo - 1 hour 
+* Update logic so keychain values can be updated when user edits - 3 hours 
 
 Friday: 
-* Lottery home shows if lottery is open/closed (based on time of day) - 4 hours 
+* Design UI that indicates whether a lottery is open or closed - 1 hour 
+* Implement UI based on time - 3 hours  
 
 #### Week 4
 _starting the polish_
+
 Monday: 
 * Choose fonts and colors - 3 hours
+* Add fonts and colors to UIColor+Utility and UIFont+Utility - 1 hour
 
 Tuesday:  
 * Layout and design edits - 3 hours 
@@ -154,10 +162,11 @@ Wednesday:
 * Draft and edit copy for Welcome, GetUserInfo, and Settings - 3 hours 
 
 Thursday: 
-* Add graphics to welcome - 4 hours
+* Create graphics from app interface to add to Welcome screen - 3 hours
+* Add graphics to Welcome screen - 1 hour 
 
 Friday: 
-* App icon/logo - 4 hours 
+* Design App icon/logo - 4 hours 
 
 #### Week 5
 _submitting to the App Store_
