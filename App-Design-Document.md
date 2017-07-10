@@ -50,6 +50,7 @@ A typical user would open the app to a homepage that lists every lottery availab
 #### External services
 * [SwiftKeychainWrapper](https://github.com/jrendel/SwiftKeychainWrapper)
 * [DLLocalNotifications](https://github.com/d7laungani/DLLocalNotifications)
+* [IQKeyboardManager](https://github.com/hackiftekhar/IQKeyboardManager)
 
 #### Views, View Controllers, and other Classes
 Views: 
