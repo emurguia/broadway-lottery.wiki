@@ -87,7 +87,6 @@ Monday:
 * Finish App Design Document - 4 hours 
 
 Tuesday: 
-Welcome 
 * Create storyboard with ability to swipe through to different views - 1 hour
 * Add text elements and images for each view - 1 hour
 * Connect button to CollectUserInfo - 1 hour 
@@ -95,24 +94,25 @@ Welcome
 Wednesday:
 * Set up Storyboard and connect to ViewController - .5 hours 
 * As user fills out textfields, save data to keychain - 3 hours 
+
 Thursday:
 * Create Constants.swift to store key values for keychain - 1 hour  
 * Switch view to LotteryHome after last screen - 2 hours
+
 Friday:
 * Set up UserDefaults isLoggedIn - 1 hour 
 * Configure AppDelegate so welcome/collect user info only shows up if first time user - 3 hours 
 
 #### Week 2
 Monday: 
-LotteryHome
 * Create Show class with title, open time, close time variables - .5 hours 
 * Create enum with cases for all shows - .5 hours 
 * Create TableView and TableViewCell and populate with shows - 3 hours 
 
-Tuesday
+Tuesday:
 * Set up WKWebViews for every lottery entry page - 4 hours 
 
-Wednesday 
+Wednesday:
 * Connect each cell to corresponding Lottery Web Page - 4 hours 
 
 Thursday: 
@@ -124,7 +124,6 @@ Friday:
 * Test autofill functionalities - 1 hour 
 
 #### Week 3
-Options
 Monday: 
 * Create Settings Storyboard - 1 hour 
 * Set up DLLocalNotifications pod - .5 hours 
