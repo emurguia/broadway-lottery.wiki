@@ -85,10 +85,10 @@ Supporting:
 
 #### Week 1
 Monday: 
-* Finish App Design Document - 4 hours 
+* Finish App Design Document - 4 hours - DONE 
 
 Tuesday: 
-* Create Welcome storyboard with ability to swipe through to different views - 1 hour
+* Create Welcome storyboard with ability to swipe through to different views - 1 hour - DONE 
 * Add text elements and images for each view - 1 hour
 * Connect button to CollectUserInfo - 1 hour 
 
