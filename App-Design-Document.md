@@ -93,18 +93,18 @@ Tuesday:
 * Connect button to CollectUserInfo - 1 hour 
 
 Wednesday:
-* Set up UserInput storyboard and connect to ViewController - .5 hours 
+* Set up CollectUserInfo storyboard and connect to ViewController - .5 hours 
 * Set up SwiftKeychainWrapper pod - .5 hours 
 * Put values of textfields into keychains- 3 hours 
 
 Thursday:
 * Set up IQKeyboardManager pod - .5 hours 
 * Create Constants.swift to store key values for keychain - 1 hour  
-* Create "Finished" button in UserInput to take user to Lottery Home- 2 hours
+* Create "Finished" button in CollectUserInfo to take user to Lottery Home- 2 hours
 
 Friday:
 * Set up UserDefaults isLoggedIn - 1 hour 
-* Configure AppDelegate so Welcome/Collect User Info only shows up if first time user - 3 hours 
+* Configure AppDelegate so Welcome/CollectUserInfo only shows up if first time user - 3 hours 
 
 #### Week 2
 Monday: 
