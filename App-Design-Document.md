@@ -103,8 +103,8 @@ Thursday:
 * Create "Finished" button in CollectUserInfo to take user to Lottery Home- 2 hours - DONE 
 
 Friday:
-* Set up UserDefaults isLoggedIn - 1 hour 
-* Configure AppDelegate so Welcome/CollectUserInfo only shows up if first time user - 3 hours 
+* Set up UserDefaults isLoggedIn - 1 hour - DONE 
+* Configure AppDelegate so Welcome/CollectUserInfo only shows up if first time user - 3 hours - DONE 
 
 #### Week 2
 Monday: 
