@@ -108,10 +108,10 @@ Friday:
 
 #### Week 2
 Monday: 
-* Create Show class with title, open time, close time variables - .5 hours 
+* Create Show class with title, open time, close time variables - .5 hours - DONE 
 * Create enum with cases for all shows - .5 hours 
-* Create TableView for LotteryHome - .5 hours 
-* Create ShowCell - .5 hours
+* Create TableView for LotteryHome - .5 hours - DONE
+* Create ShowCell - .5 hours - DONE 
 * Populate ShowCells with show information - 2 hours 
 
 Tuesday:
