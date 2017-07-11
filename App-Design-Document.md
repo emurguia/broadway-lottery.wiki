@@ -100,7 +100,7 @@ Wednesday:
 
 Thursday:
 * Create Constants.swift to store key values for keychain - 1 hour - DONE 
-* Create "Finished" button in CollectUserInfo to take user to Lottery Home- 2 hours
+* Create "Finished" button in CollectUserInfo to take user to Lottery Home- 2 hours - DONE 
 
 Friday:
 * Set up UserDefaults isLoggedIn - 1 hour 
