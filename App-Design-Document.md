@@ -96,10 +96,10 @@ Wednesday:
 * Set up CollectUserInfo storyboard and connect to ViewController - .5 hours - DONE 
 * Set up SwiftKeychainWrapper pod - .5 hours - DONE 
 * Set up IQKeyboardManager pod - .5 hours - DONE 
-* Put values of textfields into keychains- 3 hours 
+* Put values of textfields into keychains- 3 hours - DONE 
 
 Thursday:
-* Create Constants.swift to store key values for keychain - 1 hour  
+* Create Constants.swift to store key values for keychain - 1 hour - DONE 
 * Create "Finished" button in CollectUserInfo to take user to Lottery Home- 2 hours
 
 Friday:
