@@ -112,7 +112,7 @@ Monday:
 * Create enum with cases for all shows - .5 hours 
 * Create TableView for LotteryHome - .5 hours - DONE
 * Create ShowCell - .5 hours - DONE 
-* Populate ShowCells with show information - 2 hours 
+* Populate ShowCells with show information - 2 hours - DONE 
 
 Tuesday:
 * Collect URLs of all online lotteries to connect to - .5 hours 
