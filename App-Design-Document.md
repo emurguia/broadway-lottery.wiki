@@ -50,6 +50,7 @@ A typical user would open the app to a homepage that lists every lottery availab
 * [SwiftKeychainWrapper](https://github.com/jrendel/SwiftKeychainWrapper)
 * [DLLocalNotifications](https://github.com/d7laungani/DLLocalNotifications)
 * [IQKeyboardManager](https://github.com/hackiftekhar/IQKeyboardManager)
+* [SwiftWebVC](https://github.com/meismyles/SwiftWebVC)
 
 #### Views, View Controllers, and other Classes
 Views: 
@@ -115,11 +116,11 @@ Monday:
 * Populate ShowCells with show information - 2 hours - DONE 
 
 Tuesday:
-* Collect URLs of all online lotteries to connect to - .5 hours 
-* Set up WKWebViews for every lottery entry web page - 4 hours 
+* Collect URLs of all online lotteries to connect to - .5 hours - DONE 
+* Set up SwiftWebVC for every lottery entry web page - 4 hours - DONE
 
 Wednesday:
-* Connect each cell to corresponding Lottery Web Page - 4 hours 
+* Connect each cell to corresponding Lottery Web Page - 4 hours - DONE 
 
 Thursday: 
 * Get ids of inputs for all lottery entry websites - 1 hour 
