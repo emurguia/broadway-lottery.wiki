@@ -123,12 +123,12 @@ Wednesday:
 * Connect each cell to corresponding Lottery Web Page - 4 hours - DONE 
 
 Thursday: 
-* Get ids of inputs for all lottery entry websites - 1 hour 
-* Write JavaScript to autofill user info - 3 hours 
+* Get ids of inputs for all lottery entry websites - 1 hour - DONE
+* Write JavaScript to autofill user info - 3 hours - DONE
 
 Friday: 
-* Inject JavaScript into WKWebView by creating WKUserScripts for each website - 3 hours 
-* Test autofill functionalities - 1 hour 
+* Inject JavaScript into WKWebView by creating WKUserScripts for each website - 3 hours - DONE 
+* Test autofill functionalities - 1 hour - DONE 
 
 #### Week 3
 Monday: 
