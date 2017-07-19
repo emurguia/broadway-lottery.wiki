@@ -132,8 +132,9 @@ Friday:
 
 #### Week 3
 Monday: 
-* Create Settings Table View and connect to View Controller - .5 hours
-* Set up Settings Cell and Show Notification Cell - 1 hour 
+* Create Settings Table View and connect to View Controller - .5 hours - DONE
+* Set up Settings Cell and Show Notification Cell - 1 hour - DONE
+* Display Show Notifications dynamically - 3 hours - DONE
 * Set up DLLocalNotifications pod - .5 hours 
 * Set up notifications for shows based on lottery opening/closing times - 5 hours 
 
