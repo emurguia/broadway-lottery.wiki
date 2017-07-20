@@ -48,7 +48,6 @@ A typical user would open the app to a homepage that lists every lottery availab
 
 #### External services
 * [SwiftKeychainWrapper](https://github.com/jrendel/SwiftKeychainWrapper)
-* [DLLocalNotifications](https://github.com/d7laungani/DLLocalNotifications)
 * [IQKeyboardManager](https://github.com/hackiftekhar/IQKeyboardManager)
 * [SwiftWebVC](https://github.com/meismyles/SwiftWebVC)
 
@@ -135,8 +134,7 @@ Monday:
 * Create Settings Table View and connect to View Controller - .5 hours - DONE
 * Set up Settings Cell and Show Notification Cell - 1 hour - DONE
 * Display Show Notifications dynamically - 3 hours - DONE
-* Set up DLLocalNotifications pod - .5 hours 
-* Set up notifications for shows based on lottery opening/closing times - 5 hours 
+* Set up notifications for shows based on lottery opening/closing times - 5 hours - DONE 
 
 Tuesday: 
 * Continue setting up notifications 
