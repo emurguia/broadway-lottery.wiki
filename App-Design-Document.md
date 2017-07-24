@@ -138,7 +138,7 @@ Monday:
 
 Tuesday: 
 * Continue setting up notifications 
-* Test notifications based on time - 1 hour 
+* Test notifications based on time - 1 hour - DONE 
 
 Wednesday: 
 * Connect on/off slider with sending notifications for shows - 4 hours 
