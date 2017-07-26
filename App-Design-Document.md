@@ -141,19 +141,26 @@ Tuesday:
 * Test notifications based on time - 1 hour - DONE 
 
 Wednesday: 
-* Connect on/off slider with sending notifications for shows - 4 hours 
+* Connect on/off slider with sending notifications for shows - 4 hours - DONE 
 
 Thursday: 
-* Create a Edit User Info Button that directs view to CollectUserInfo - 1 hour 
+* Create a Edit User Info Button that directs view to CollectUserInfo - 1 hour - DONE 
 * Update logic so keychain values can be updated when user edits - 3 hours 
 
 Friday: 
 * Design UI that indicates whether a lottery is open or closed - 1 hour 
 * Implement UI based on time - 3 hours  
 
+Other tasks: 
+* Collect User Info - Form validation → prevent user from continuing if not all fields are filled out 
+* Figure out how to vary lottery close time based on matt/evening performance 
+* Display lottery open/close times in local times instead of eastern time 
+* Figure out how to link Facebook/Twitter apps to web views
+* Refresh Settings page when application becomes active 
+
+
 #### Week 4
 _starting the polish_
-
 Monday: 
 * Choose fonts and colors - 3 hours
 * Add fonts and colors to UIColor+Utility and UIFont+Utility - 1 hour
@@ -173,6 +180,7 @@ Friday:
 
 #### Week 5
 _submitting to the App Store_
+
 * User Testing 
 * Bug fixes and final tweaks 
 
