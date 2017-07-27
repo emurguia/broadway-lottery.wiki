@@ -154,6 +154,7 @@ Friday:
 Other tasks: 
 * Display lottery open/close times in local times instead of eastern time - DONE 
 * Refresh Settings page when application becomes active 
+* Add Header to Notifications Table View (explanation)
 * Collect User Info - Form validation → prevent user from continuing if not all fields are filled out 
 * Figure out how to link Facebook/Twitter apps to web views
 * Figure out how to vary lottery close time based on matt/evening performance 
