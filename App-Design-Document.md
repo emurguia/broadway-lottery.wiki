@@ -152,11 +152,12 @@ Friday:
 * Implement UI based on time - 3 hours  
 
 Other tasks: 
-* Collect User Info - Form validation → prevent user from continuing if not all fields are filled out 
-* Figure out how to vary lottery close time based on matt/evening performance 
-* Display lottery open/close times in local times instead of eastern time 
-* Figure out how to link Facebook/Twitter apps to web views
+* Display lottery open/close times in local times instead of eastern time - DONE 
 * Refresh Settings page when application becomes active 
+* Collect User Info - Form validation → prevent user from continuing if not all fields are filled out 
+* Figure out how to link Facebook/Twitter apps to web views
+* Figure out how to vary lottery close time based on matt/evening performance 
+
 
 
 #### Week 4
@@ -183,6 +184,7 @@ _submitting to the App Store_
 
 * User Testing 
 * Bug fixes and final tweaks 
+* Double check all lottery times
 
 
 [Back to top ^](#)
