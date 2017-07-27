@@ -153,7 +153,7 @@ Friday:
 
 Other tasks: 
 * Display lottery open/close times in local times instead of eastern time - DONE 
-* Fix midnight am/pm issue
+* Fix midnight am/pm issue - DONE 
 * Refresh Settings page when application becomes active 
 * Add Header to Notifications Table View (explanation)
 * Collect User Info - Form validation → prevent user from continuing if not all fields are filled out 
