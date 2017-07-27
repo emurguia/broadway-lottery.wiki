@@ -145,7 +145,7 @@ Wednesday:
 
 Thursday: 
 * Create a Edit User Info Button that directs view to CollectUserInfo - 1 hour - DONE 
-* Update logic so keychain values can be updated when user edits - 3 hours 
+* Update logic so keychain values can be updated when user edits - 3 hours - DONE 
 
 Friday: 
 * Design UI that indicates whether a lottery is open or closed - 1 hour 
